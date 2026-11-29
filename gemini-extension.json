@@ -1,7 +1,7 @@
 {
   "name": "ilang",
-  "version": "1.0.2",
-  "description": "iLang, the native language of AI, as MCP tools from mcp.ilang.ai/mcp: the official runtime, the canon grammar validator, dictionary and FAQ lookup, SOUL 2.0 and Source Book 2.9. Read-only, no key.",
+  "version": "1.0.3",
+  "description": "iLang, the native language of AI, as MCP tools from mcp.ilang.ai/mcp: the official runtime, the canon grammar validator, dictionary and FAQ lookup, SOUL 2.1 and Source Book 2.10. Read-only, no key.",
   "mcpServers": {
     "ilang": {
       "httpUrl": "https://mcp.ilang.ai/mcp",

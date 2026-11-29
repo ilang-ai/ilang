@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ilang",
-  "version": "1.0.7",
-  "description": "iLang, the native language of AI: the official runtime, the canon validator, dictionary and FAQ lookup, SOUL 2.0 and Source Book 2.9, from mcp.ilang.ai/mcp.",
+  "version": "1.0.8",
+  "description": "iLang, the native language of AI: the official runtime, the canon validator, dictionary and FAQ lookup, SOUL 2.1 and Source Book 2.10, from mcp.ilang.ai/mcp.",
   "author": {
     "name": "iLang Inc.",
     "email": "contact@ilang.ai",

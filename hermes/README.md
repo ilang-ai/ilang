@@ -25,8 +25,8 @@ Nine tools, all read-only, served by `mcp.ilang.ai`:
 | `ilang_validate` | Checks iLang text with the canon grammar and registry validator; an unknown modifier comes back with the registered one it probably meant |
 | `ilang_lookup` | Looks up an iLang verb, modifier, entity or declaration in the dictionary; says when nothing matches |
 | `ilang_faq` | Returns the published ilang.ai FAQ entries closest to a question about the protocol |
-| `ilang_soul` | Returns SOUL 2.0, the published default persona document, with version, date, DOI and sha256 |
-| `ilang_source_book` | Returns Source Book 2.9, the engineering book every iLang engineering book is anchored to |
+| `ilang_soul` | Returns SOUL 2.1, the published default persona document, with version, date, DOI and sha256 |
+| `ilang_source_book` | Returns Source Book 2.10, the engineering book every iLang engineering book is anchored to |
 | `ilang_book_check` | Runs the Source Book's two acceptance checks, A1 and A2, on an engineering book |
 
 The skill `ilang:ilang` tells Hermes to load the runtime once per task that involves iLang, validate anything it writes in iLang before handing it over, and turn a tutorial into BOOK.md with the Source Book.

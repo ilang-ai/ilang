@@ -1,7 +1,7 @@
 {
   "name": "ilang",
-  "version": "1.0.8",
-  "description": "iLang, the native language of AI: the official runtime, the canon validator, dictionary and FAQ lookup, SOUL 2.0 and Source Book 2.9, from mcp.ilang.ai/mcp.",
+  "version": "1.0.9",
+  "description": "iLang, the native language of AI: the official runtime, the canon validator, dictionary and FAQ lookup, SOUL 2.1 and Source Book 2.10, from mcp.ilang.ai/mcp.",
   "author": {
     "name": "iLang Inc.",
     "email": "contact@ilang.ai",
@@ -16,7 +16,7 @@
   "interface": {
     "displayName": "iLang",
     "shortDescription": "The native language of AI",
-    "longDescription": "Gives the model the official iLang through read-only MCP tools: the runtime (checked against the canon's sha256) or its syntax and vocabulary alone, any section of the full text, the canon grammar validator, lookup over the dictionary and the ilang.ai FAQ, and the two published iLang documents, SOUL 2.0 and Source Book 2.9, with version, DOI and sha256. With the Source Book, the model can turn a tutorial into BOOK.md, an iLang engineering book, and check it with ilang_book_check. No API key.",
+    "longDescription": "Gives the model the official iLang through read-only MCP tools: the runtime (checked against the canon's sha256) or its syntax and vocabulary alone, any section of the full text, the canon grammar validator, lookup over the dictionary and the ilang.ai FAQ, and the two published iLang documents, SOUL 2.1 and Source Book 2.10, with version, DOI and sha256. With the Source Book, the model can turn a tutorial into BOOK.md, an iLang engineering book, and check it with ilang_book_check. No API key.",
     "developerName": "iLang Inc.",
     "category": "Developer Tools",
     "capabilities": ["Read"],
