@@ -42,6 +42,13 @@ codex plugin marketplace add ilang-ai/ilang
 
 Then `/plugins`, install `ilang`, and start a new session. The plugin folder, `plugins/ilang/`, is the package submitted to the ChatGPT plugin directory.
 
+**You use Hermes Agent.** The same server and skill ship as a Hermes plugin from this repository's `hermes/` folder.
+
+```bash
+hermes plugins install ilang
+hermes plugins enable ilang
+```
+
 **You build with an API.** Install the loader and wrap your messages:
 
 ```bash
