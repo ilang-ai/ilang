@@ -12,10 +12,8 @@ abstract: >-
   the same context. Python and JavaScript implementations are provided.
 type: software
 authors:
-  - given-names: "Long Quan"
-    family-names: "Zhu"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
-    affiliation: "iLang Inc."
+  - name: "iLang Inc."
+    website: "https://ilang.ai"
 repository-code: "https://github.com/ilang-ai/ilang"
 url: "https://ilang.ai"
 license: MIT

@@ -26,6 +26,9 @@
     "directory": "js"
   },
   "bugs": "https://github.com/ilang-ai/ilang/issues",
-  "author": "Long Quan Zhu (https://orcid.org/0009-0004-4540-8082)",
+  "author": {
+    "name": "iLang Inc.",
+    "url": "https://ilang.ai"
+  },
   "license": "MIT"
 }

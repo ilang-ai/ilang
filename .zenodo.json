@@ -6,7 +6,7 @@
   "license": "MIT",
   "access_right": "open",
   "creators": [
-    {"name": "Zhu, Long Quan", "orcid": "0009-0004-4540-8082", "affiliation": "iLang Inc."}
+    {"name": "iLang Inc."}
   ],
   "keywords": ["iLang", "AI agents", "large language models", "protocol", "runtime loader", "prompt context", "reproducibility"],
   "related_identifiers": [

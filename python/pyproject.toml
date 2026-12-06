@@ -9,7 +9,7 @@ description = "The iLang loader: fetches the official iLang runtime, verifies it
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Long Quan Zhu" }]
+authors = [{ name = "iLang Inc." }]
 keywords = ["ilang", "iLang", "ai", "llm", "prompt", "protocol", "agent", "openai", "anthropic", "gemini", "deepseek"]
 classifiers = [
   "Programming Language :: Python :: 3",
