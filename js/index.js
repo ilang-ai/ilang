@@ -71,7 +71,7 @@ export class Loader {
     if (!OFFICIAL.some((p) => url.startsWith(p)) && !(this.custom && this.origins.some((o) => url.startsWith(o)))) {
       throw new LoaderError(`refusing to fetch from ${url}`);
     }
-    const res = await fetch(url, { headers: { "User-Agent": "ilang-loader-js/1.1.5" },
+    const res = await fetch(url, { headers: { "User-Agent": "ilang-loader-js/1.1.6" },
       signal: AbortSignal.timeout(this.timeoutMs) });
     if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);   // not a LoaderError: #load retries those with a fresh manifest
     return Buffer.from(await res.arrayBuffer());

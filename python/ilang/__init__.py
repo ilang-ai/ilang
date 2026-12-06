@@ -12,7 +12,7 @@ import time
 from .injector import _has_runtime, block, inject
 from .loader import Loader, LoaderError, iso
 
-__version__ = "1.1.5"
+__version__ = "1.1.6"
 __all__ = ["load", "wrap", "system", "status", "configure", "Loader", "LoaderError"]
 
 _loader = None
