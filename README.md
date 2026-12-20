@@ -5,6 +5,7 @@
 **Don't learn iLang. Your AI should.**
 
 [![PyPI](https://img.shields.io/pypi/v/ilang-protocol?label=pip%20install%20ilang-protocol)](https://pypi.org/project/ilang-protocol/) [![npm](https://img.shields.io/npm/v/ilang-protocol?label=npm%20install%20ilang-protocol)](https://www.npmjs.com/package/ilang-protocol) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22899027.svg)](https://doi.org/10.5281/zenodo.22899027)
+[![iLang in use](https://ilang.ai/api/pulse-badge)](https://ilang.ai/pulse/)
 
 iLang is a protocol for AI, not a language for people to memorise. You keep saying what you want in your own words: your goals, your conditions, what may and may not be done. The AI reads iLang, writes it, checks it and works by it.
 
